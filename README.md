@@ -177,20 +177,6 @@ The react static site generator that separates editing and code concerns
 
 **Latest:** 1.0.0-alpha.44 2017-01-19 https://cuttlebelle.com
 
-## Datenstrom Yellow
-
-Datenstrom Yellow is for people who make small websites.
-
-**Technology:** PHP
-
-**Templating:** HTML / PHP
-
-**Formatting:** Markdown
-
-**Open source:** [yes](https://github.com/datenstrom/yellow)
-
-**Website:** https://datenstrom.se/yellow/
-
 ## deeno
 
 A simple flat-file CMS with no database. Upload. Login. Publish.
@@ -815,6 +801,20 @@ WonderCMS is a simple, secure flat file CMS
 **Open source:** [yes](https://github.com/robiso/wondercms)
 
 **Website:** http://wondercms.com/
+
+## Yellow
+
+Yellow is for people who make small websites.
+
+**Technology:** PHP
+
+**Templating:** HTML / PHP
+
+**Formatting:** Markdown
+
+**Open source:** [yes](https://github.com/annaesvensson/yellow)
+
+**Website:** https://github.com/annaesvensson/yellow
 
 ## ZwiiCMS
 
