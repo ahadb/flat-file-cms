@@ -788,6 +788,20 @@ Simple and tiny PHP flat-file site engine.
 
 **Open source:** [yes](https://github.com/deseven/vodka)
 
+## W
+
+Wiki for creative and heterogeneous Web spaces.
+
+**Technology:** PHP
+
+**Templating:** HTML, CSS, JS
+
+**Formatting:** Markdown, HTML
+
+**Open source:** [yes](https://github.com/vincent-peugnet/wcms)
+
+**Website:** https://w.club1.fr
+
 ## Wintersmith
 
 Flexible, minimalistic, multi-platform static site generator built on top of node.js.
