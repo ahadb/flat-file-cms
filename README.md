@@ -29,6 +29,20 @@ This can be a debatable topic, and this small project&rsquo;s aim to is to intro
 
 Personally, I am all for Flat-File CMS&rsquo;s for personal blogs. View them below in alphabetical order:
 
+## AD-EDIT5
+
+A lightweight, open-source hybrid CMS from Okinawa, Japan. No database required; content is stored in flat files (mainly TSV) and can be published as both HTML and JSON. The admin UI supports five languages and dark mode.
+
+**Technology:** Perl CGI
+
+**Templating:** HTML / CSS / SSI
+
+**Formatting:** HTML / JSON / CSV / XML
+
+**Open source:** [yes](https://github.com/NorenzPRO/AD-EDIT5/blob/main/LICENSE) (MIT)
+
+**Website:** https://github.com/NorenzPRO/AD-EDIT5
+
 ## AjaxCMS 
 
 Client side (browser) based CMS.  Only static files stored on server. Emphasis on background animation and page transitions.
